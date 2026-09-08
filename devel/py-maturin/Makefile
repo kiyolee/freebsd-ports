@@ -21,7 +21,7 @@ BUILD_DEPENDS=	${PY_SETUPTOOLS} \
 LIB_DEPENDS=	libzstd.so:archivers/zstd
 
 USES=		cargo python
-USE_PYTHON=	autoplist concurrent pep517
+USE_PYTHON=	allflavors autoplist concurrent pep517
 
 CARGO_BUILD=	no
 CARGO_INSTALL=	no
